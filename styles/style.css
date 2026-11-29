@@ -34,7 +34,7 @@ body {
     min-height: 100vh;
     overflow-x: hidden;
     color: var(--white);
-    font-family: "Poppins", sans-serif;
+    font-family: "Manrope", sans-serif;
     background:
         radial-gradient(ellipse at 12% 12%, rgba(94, 183, 210, 0.18), transparent 34rem),
         radial-gradient(ellipse at 88% 35%, rgba(166, 132, 210, 0.12), transparent 32rem),
@@ -181,17 +181,17 @@ section:not(.home)::before {
 
 .home-text h1 {
     margin-bottom: 14px;
-    font-family: "DM Sans", sans-serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-size: clamp(2.4rem, 5vw, 4.4rem);
     line-height: 1.12;
-    letter-spacing: -2.2px;
-    font-weight: 700;
+    letter-spacing: -1.2px;
+    font-weight: 600;
 }
 
 .home-text h1 span {
     display: block;
     margin-top: 6px;
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.12em;
     font-weight: 700;
     font-style: italic;
@@ -335,12 +335,20 @@ section:not(.home)::before {
 
 .section-title {
     color: var(--white);
-    font-family: "Orbitron", sans-serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-size: clamp(1.9rem, 4vw, 2.65rem);
     line-height: 1.3;
+    font-weight: 700;
+    letter-spacing: -0.5px;
 }
 
 .section-title span { color: var(--cyan); }
+
+#about .section-title,
+#about .section-title span {
+    font-weight: 700;
+    -webkit-text-stroke: 0.25px currentColor;
+}
 
 .glass-card {
     border: 1px solid var(--border);
@@ -393,7 +401,9 @@ section:not(.home)::before {
 .contact-content h3 {
     margin-bottom: 12px;
     color: var(--cyan);
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.35rem;
+    font-weight: 700;
 }
 
 .about-content p,
@@ -401,6 +411,21 @@ section:not(.home)::before {
     color: var(--text);
     font-size: 0.94rem;
     line-height: 1.95;
+}
+
+.about-content h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.55rem;
+    font-style: italic;
+    letter-spacing: 0.2px;
+}
+
+.about-content p {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0.15px;
 }
 
 /* Hobbies and skills */
@@ -443,7 +468,10 @@ section:not(.home)::before {
 .project-box h3 {
     margin-bottom: 12px;
     color: var(--white);
-    font-size: 1.05rem;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.28rem;
+    font-weight: 700;
+    letter-spacing: 0.1px;
 }
 
 .hobby-box p,
@@ -469,7 +497,7 @@ section:not(.home)::before {
 
 .project-number {
     color: var(--cyan);
-    font-family: "Orbitron", sans-serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.7rem;
     font-weight: 700;
 }
