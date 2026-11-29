@@ -1,38 +1,23 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="The personal portfolio of Clarence Antoniega, an Information Technology student interested in robotics, programming, and emerging technologies.">
-
+    <meta name="description" content="The personal portfolio of Joelian Albino, an Information Technology student interested in robotics, programming, and emerging technologies.">
+    <meta name="theme-color" content="#070b18">
     <title>Joelian Albino | Personal Portfolio</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700&family=Playfair+Display:ital,wght@1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="styles/style.css">
-
-
-<!-- Font Awesome Social Icons -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 </head>
 
 <body>
-
-    <!-- NAVIGATION BAR -->
-    <header>
+    <header class="site-header">
         <nav class="navbar" aria-label="Main navigation">
-
-            <a href="#home" class="logo">
-                JOELIAN<span>.</span>
-            </a>
-
+            <a href="#home" class="logo" aria-label="Joelian Albino home">JOELIAN<span>.</span></a>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -41,343 +26,162 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
         </nav>
     </header>
 
-
-    <!-- HOME SECTION -->
     <main>
-
-    <section id="home" class="home">
-
-        <div class="home-content">
-
-            <div class="home-text">
-
-                <p class="welcome">
-                    WELCOME TO MY PERSONAL PORTFOLIO
-                </p>
-
-                <h1>
-                    Hello, I'm
-                    <span>Joelian Albino</span>
-                </h1>
-
-                <h2>
-                    IT Student | Aspiring Robotics Engineer
-                </h2>
-
-                <p class="intro">
-                    Hello, My name is Joelian Albino, and I am a student who is eager to learn, explore new ideas, and develop my skills. This portfolio
-                     showcases my activities, projects, achievements, and learnings throughout my academic journey. It represents my hard work, creativity, and dedication to 
-                     improving myself. I hope this portfolio reflects my growth and the knowledge I have gained.
-
-                </p>
-
-                <div class="home-buttons">
-                    <a href="#projects" class="btn">
-                        Explore My Projects
-                    </a>
-
-                    <a href="#contact" class="btn btn-outline">
-                        Contact Me
-                    </a>
+        <section id="home" class="home section">
+            <div class="home-content">
+                <div class="home-text">
+                    <p class="welcome"><span class="status-dot"></span> WELCOME TO MY PERSONAL PORTFOLIO</p>
+                    <h1>Hello, I'm <span>Joelian Albino</span></h1>
+                    <h2>IT Student <span class="separator">|</span> Aspiring Robotics Engineer</h2>
+                    <p class="intro">
+                        I am an Information Technology student who enjoys learning, exploring new ideas,
+                        and developing practical skills. This portfolio presents my academic journey,
+                        activities, projects, and the knowledge I continue to build through creativity,
+                        curiosity, and dedication.
+                    </p>
+                    <div class="home-buttons">
+                        <a href="#projects" class="btn">Explore My Projects <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
                 </div>
 
-            </div>
-
-
-            <!-- PROFILE IMAGE -->
-            <div class="home-image">
-
-                <div class="image-glow"></div>
-
-                <img
-                    src="assets/profile.jpg"
-                    alt="Portrait of Clarence Antoniega"
-                >
-
-            </div>
-
-        </div>
-
-        <a href="#about" class="scroll-down">
-            Explore More ↓
-        </a>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="about section">
-
-        <div class="section-heading">
-            <p class="section-subtitle">GET TO KNOW ME</p>
-            <h2 class="section-title">
-                About <span>Me</span>
-            </h2>
-        </div>
-
-        <div class="about-content">
-
-            <h3>Introduction</h3>
-
-            <p>
-                Hello! I am Joelian Albino, and this is my personal portfolio. This portfolio contains my school activities, projects, experiences, 
-                and accomplishments. Through these works, I want to share what I have learned and how I have improved my skills and abilities. Every 
-                activity is an opportunity for me to grow, gain knowledge, and become a better student. Thank you for taking the time to explore my portfolio!
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- HOBBIES SECTION -->
-    <section id="hobbies" class="hobbies section">
-
-        <div class="section-heading">
-            <p class="section-subtitle">WHAT I ENJOY</p>
-            <h2 class="section-title">
-                My <span>Hobbies</span>
-            </h2>
-        </div>
-
-        <div class="hobbies-container">
-
-            <div class="hobby-box">
-                <div class="hobby-icon"></div>
-                <i class="fa-solid fa-tv"></i>
-                <h3>Watching Horror Movies </h3>
-                <p>
-                    I enjoy watching horror movies because I love the thrill and excitement they bring.
-                     I also like how they create suspense and keep me curious about what will happen next.
-
-                </p>
-            </div>
-
-            <div class="hobby-box">
-                <div class="hobby-icon">🎮</div>
-                <h3>Listening to Music</h3>
-                <p>
-                    I enjoy listening to music because it makes me feel relaxed and happy. I also love 
-                    how music helps me express my emotions and forget my worries.
-                </p>
-            </div>
-
-                        <div class="hobby-box">
-                <div class="hobby-icon">
-                    <i class="fa-solid fa-tv"></i>
+                <div class="home-image">
+                    <div class="image-glow" aria-hidden="true"></div>
+                    <img src="assets/profile.jpg" alt="Portrait of Joelian Albino">
+                    <span class="image-caption"><i class="fa-solid fa-code"></i> Learning • Creating • Improving</span>
                 </div>
-                <h3>Reading </h3>
-                <p>
-                    I enjoy reading because they help me gain knowledge and learn new things. 
-                    I also love reading because it improves my imagination and allows me to explore different 
-                    stories and ideas.
-                </p>
             </div>
-        </div>
+            <a href="#about" class="scroll-down"><span>SCROLL TO EXPLORE</span><i class="fa-solid fa-arrow-down"></i></a>
+        </section>
 
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="skills section">
-
-        <div class="section-heading">
-            <p class="section-subtitle">MY TECHNICAL ABILITIES</p>
-            <h2 class="section-title">
-                My <span>Skills</span>
-            </h2>
-        </div>
-
-        <div class="skills-container">
-
-            <div class="skill-box">
-                <div class="skill-icon">🤖</div>
-                <h3>Arduino & Electronics</h3>
-                <p>
-                    Exploring Arduino programming, electronic
-                    components, and creating sensor-based
-                    projects.
-                </p>
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="section-subtitle">GET TO KNOW ME</p>
+                <h2 class="section-title">About <span>Me</span></h2>
             </div>
-
-            <div class="skill-box">
-                <div class="skill-icon">🌐</div>
-                <h3>HTML & CSS</h3>
-                <p>
-                    Creating and designing websites using
-                    HTML for structure and CSS for styling.
-                </p>
+            <div class="about-content glass-card">
+                <div class="about-mark"><i class="fa-solid fa-user-astronaut"></i></div>
+                <div>
+                    <h3>Introduction</h3>
+                    <p>
+                        Hello! I am Joelian Albino, an Information Technology student who is eager to
+                        gain knowledge and improve my abilities. This portfolio contains selected school
+                        activities, projects, experiences, and accomplishments. Each task gives me an
+                        opportunity to learn, solve problems, and become more confident in my skills.
+                        I hope you enjoy exploring my work and seeing my progress.
+                    </p>
+                </div>
             </div>
+        </section>
 
-            <div class="skill-box">
-                <div class="skill-icon">💻</div>
-                <h3>PHP Programming</h3>
-                <p>
-                    Learning server-side programming and
-                    developing basic web applications.
-                </p>
+        <section id="hobbies" class="section">
+            <div class="section-heading">
+                <p class="section-subtitle">WHAT I ENJOY</p>
+                <h2 class="section-title">My <span>Hobbies</span></h2>
             </div>
-
-            <div class="skill-box">
-                <div class="skill-icon">🗄️</div>
-                <h3>Database Management</h3>
-                <p>
-                    Learning how to organize, store, retrieve,
-                    and manage information using databases.
-                </p>
+            <div class="hobbies-container">
+                <article class="hobby-box glass-card">
+                    <div class="hobby-icon"><i class="fa-solid fa-film"></i></div>
+                    <h3>Watching Horror Movies</h3>
+                    <p>I enjoy horror movies because of their suspense, unexpected moments, and exciting stories that keep me curious about what happens next.</p>
+                </article>
+                <article class="hobby-box glass-card">
+                    <div class="hobby-icon"><i class="fa-solid fa-music"></i></div>
+                    <h3>Listening to Music</h3>
+                    <p>Music helps me relax, feel inspired, and express my emotions. I enjoy discovering songs that match my mood.</p>
+                </article>
+                <article class="hobby-box glass-card">
+                    <div class="hobby-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Reading</h3>
+                    <p>Reading helps me gain knowledge, improve my imagination, and explore different stories, perspectives, and ideas.</p>
+                </article>
             </div>
+        </section>
 
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="projects section">
-
-        <div class="section-heading">
-            <p class="section-subtitle">MY WORK AND ACTIVITIES</p>
-            <h2 class="section-title">
-                My <span>Projects</span>
-            </h2>
-        </div>
-
-        <div class="projects-container">
-
-            <div class="project-box">
-
-                <div class="project-number">01</div>
-
-                <h3>Personal Portfolio Website</h3>
-
-                <p>
-                    A personal portfolio website designed using
-                    HTML and CSS to introduce myself and showcase
-                    my background, hobbies, skills, and projects.
-                </p>
-
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <p class="section-subtitle">MY TECHNICAL ABILITIES</p>
+                <h2 class="section-title">My <span>Skills</span></h2>
             </div>
-
-
-            <div class="project-box">
-
-                <div class="project-number">02</div>
-
-                <h3>Laboratory Monitoring System</h3>
-
-                <p>
-                    A proposed system designed to monitor
-                    laboratory activities and maintain records
-                    of individuals entering and leaving the
-                    laboratory.
-                </p>
-
-                <span class="project-tag">System Development</span>
-                <span class="project-tag">Database</span>
-
+            <div class="skills-container">
+                <article class="skill-box glass-card">
+                    <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Arduino &amp; Electronics</h3>
+                    <p>Exploring Arduino programming, electronic components, and sensor-based projects.</p>
+                </article>
+                <article class="skill-box glass-card">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>HTML &amp; CSS</h3>
+                    <p>Building and styling web pages using HTML for structure and CSS for presentation.</p>
+                </article>
+                <article class="skill-box glass-card">
+                    <div class="skill-icon"><i class="fa-brands fa-php"></i></div>
+                    <h3>PHP Programming</h3>
+                    <p>Learning server-side programming and developing basic dynamic web applications.</p>
+                </article>
+                <article class="skill-box glass-card">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Database Management</h3>
+                    <p>Learning to organize, store, retrieve, and manage information using databases.</p>
+                </article>
             </div>
+        </section>
 
-
-            <div class="project-box">
-
-                <div class="project-number">03</div>
-
-                <h3>Database Management Project</h3>
-
-                <p>
-                    An academic database project focused on
-                    storing, organizing, and managing
-                    information efficiently.
-                </p>
-
-                <span class="project-tag">Database</span>
-                <span class="project-tag">Information Technology</span>
-
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="section-subtitle">MY WORK AND ACTIVITIES</p>
+                <h2 class="section-title">My <span>Projects</span></h2>
             </div>
+            <div class="projects-container">
+                <article class="project-box glass-card">
+                    <div class="project-top"><span class="project-number">01</span><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive website created to introduce myself and present my background, hobbies, skills, and selected work.</p>
+                    <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span></div>
+                </article>
+                <article class="project-box glass-card">
+                    <div class="project-top"><span class="project-number">02</span><i class="fa-solid fa-clipboard-check"></i></div>
+                    <h3>Laboratory Monitoring System</h3>
+                    <p>A proposed system for monitoring laboratory activities and keeping records of people entering and leaving the laboratory.</p>
+                    <div class="project-tags"><span class="project-tag">System Development</span><span class="project-tag">Database</span></div>
+                </article>
+                <article class="project-box glass-card">
+                    <div class="project-top"><span class="project-number">03</span><i class="fa-solid fa-server"></i></div>
+                    <h3>Database Management Project</h3>
+                    <p>An academic project focused on storing, organizing, and managing information in a structured and efficient way.</p>
+                    <div class="project-tags"><span class="project-tag">Database</span><span class="project-tag">Information Technology</span></div>
+                </article>
+            </div>
+        </section>
 
-        </div>
-
-   
-<!-- CONTACT SECTION -->
-<section id="contact" class="contact section">
-
-    <div class="section-heading">
-        <p class="section-subtitle">LET'S CONNECT</p>
-
-        <h2 class="section-title">
-            Contact <span>Me</span>
-        </h2>
-    </div>
-
-    <div class="contact-content">
-
-        <h3>Let's Get in Touch!</h3>
-
-        <p>
-            Have a question, an idea, or simply want to connect?
-            Feel free to reach out through my social media
-            accounts or send me an email.
-        </p>
-
-        <div class="social-links">
-
-            <!-- FACEBOOK -->
-            <a href="https://web.facebook.com/joelian.albino.2025?_rdc=1&_rdr#"
-               class="social-link facebook"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Visit my Facebook profile">
-
-                <i class="fa-brands fa-facebook-f"></i>
-                <span>Facebook</span>
-
-            </a>
-
-            <!-- EMAIL -->
-            <a href="mailto:joelianalbino476@gmail.com"
-               class="social-link email"
-               aria-label="Send me an email">
-
-                <i class="fa-solid fa-envelope"></i>
-                <span>Email</span>
-
-            </a>
-
-        </div>
-
-        <p class="contact-location">
-            <i class="fa-solid fa-location-dot"></i>
-            Philippines
-        </p>
-
-    </div>
-
-</section>
-
-
+        <section id="contact" class="section">
+            <div class="section-heading">
+                <p class="section-subtitle">LET'S CONNECT</p>
+                <h2 class="section-title">Contact <span>Me</span></h2>
+            </div>
+            <div class="contact-content glass-card">
+                <div class="contact-icon"><i class="fa-regular fa-paper-plane"></i></div>
+                <h3>Let's Get in Touch!</h3>
+                <p>Have a question, an idea, or simply want to connect? Feel free to reach out through my social media account or email.</p>
+                <div class="social-links">
+                    <a href="https://web.facebook.com/joelian.albino.2025?_rdc=1&_rdr" class="social-link facebook" target="_blank" rel="noopener noreferrer" aria-label="Visit my Facebook profile">
+                        <i class="fa-brands fa-facebook-f"></i><span>Facebook</span>
+                    </a>
+                    <a href="mailto:joelianalbino476@gmail.com" class="social-link email" aria-label="Send me an email">
+                        <i class="fa-solid fa-envelope"></i><span>Email Me</span>
+                    </a>
+                </div>
+                <p class="contact-location"><i class="fa-solid fa-location-dot"></i> Philippines</p>
+            </div>
+        </section>
     </main>
 
-
-    <!-- FOOTER -->
-    <footer>
-
-        <p>
-            © 2026 Joelian Albino.
-            All Rights Reserved.
-        </p>
-
-        <a href="#home" class="back-to-top">
-            Back to Top ↑
-        </a>
-
+    <footer class="footer">
+        <p>© 2026 Joelian Albino. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
     </footer>
-
 </body>
 </html>
